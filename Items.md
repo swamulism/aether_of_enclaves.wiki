@@ -2,7 +2,7 @@
 - Sword
 
 # Crafting
-- Plant
+- Grune
 - Wood
 
 # Food
